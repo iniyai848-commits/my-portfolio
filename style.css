@@ -303,12 +303,3 @@ footer {
     }
 }
 
-/* Page Loading Animation */
-body {
-    opacity: 0;
-    transition: opacity 0.8s ease;
-}
-
-body.page-loaded {
-    opacity: 1;
-}
